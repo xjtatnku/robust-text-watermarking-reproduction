@@ -1,0 +1,2 @@
+n_watermarked,n_unwatermarked,threshold,wm_mean,wm_median,wm_std,unwm_mean,unwm_median,unwm_std,tpr,fpr,f1,auc,label,watermarked_z_file,unwatermarked_z_file
+79,80,6.0,8.337628200435729,8.34386001800126,1.5901808006636862,-3.117776911865234,-3.1506176298791604,1.2123957075926737,0.9620253164556962,0.0,0.9806451612903225,1.0,main_gpt2_100_len200,./outputs/gpt2_strength_2.0_frac_0.5_len_200_num_100_z.jsonl,./outputs/gpt2_strength_0.0_frac_0.5_len_200_num_100_z.jsonl

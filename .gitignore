@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+.DS_Store
+
+# Generated experiment artifacts
+outputs/
+attacks/
+logs/
+*.pid
+
+# Large or presentation artifacts
+*.pdf
+*.pptx
+*.zip
+
+# Local caches
+.cache/
+hf_cache/
+wandb/

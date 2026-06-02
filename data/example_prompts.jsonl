@@ -1,0 +1,10 @@
+{"prefix": "Explain AI-generated text watermarking in a concise technical note.", "gold_completion": ""}
+{"prefix": "Describe why source attribution matters for large language model outputs.", "gold_completion": ""}
+{"prefix": "Summarize the difference between passive AI text detection and active watermarking.", "gold_completion": ""}
+{"prefix": "Explain a statistical hypothesis test for detecting a watermark in generated text.", "gold_completion": ""}
+{"prefix": "Describe how random deletion attacks can affect a text watermark.", "gold_completion": ""}
+{"prefix": "Analyze the tradeoff between watermark strength and generation quality.", "gold_completion": ""}
+{"prefix": "Explain the role of a secret key in vocabulary partition watermarking.", "gold_completion": ""}
+{"prefix": "Discuss limitations of text watermarking under paraphrase attacks.", "gold_completion": ""}
+{"prefix": "Summarize how z-score detection works for green-list based watermarking.", "gold_completion": ""}
+{"prefix": "Describe a small-scale reproduction plan for a language model watermarking paper.", "gold_completion": ""}

@@ -1,0 +1,18 @@
+{
+  "n_watermarked": 79,
+  "n_unwatermarked": 80,
+  "threshold": 6.0,
+  "wm_mean": 8.337628200435729,
+  "wm_median": 8.34386001800126,
+  "wm_std": 1.5901808006636862,
+  "unwm_mean": -3.117776911865234,
+  "unwm_median": -3.1506176298791604,
+  "unwm_std": 1.2123957075926737,
+  "tpr": 0.9620253164556962,
+  "fpr": 0.0,
+  "f1": 0.9806451612903225,
+  "auc": 1.0,
+  "label": "main_gpt2_100_len200",
+  "watermarked_z_file": "./outputs/gpt2_strength_2.0_frac_0.5_len_200_num_100_z.jsonl",
+  "unwatermarked_z_file": "./outputs/gpt2_strength_0.0_frac_0.5_len_200_num_100_z.jsonl"
+}
